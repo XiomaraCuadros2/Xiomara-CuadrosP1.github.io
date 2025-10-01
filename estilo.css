@@ -1,0 +1,129 @@
+/* Fondo cuadriculado azul */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: url("img/fondo.jpg");
+}
+
+/* Contenedor principal */
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+/* Encabezado */
+header {
+  text-align: left;
+  padding: 20px 0;
+}
+hr {
+  border: none;
+  height: 2px;
+  background-color: #ccc;
+  margin: 20px 0;
+}
+.logo-title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  width: 80px;
+}
+
+.titulo {
+  font-size: 2rem;
+  color: #1c7ed6;
+}
+
+.autor {
+  text-align: right;
+  font-style: italic;
+  font-size: 14px;
+}
+
+/* Secciones generales */
+section {
+  background: rgba(255,255,255,0.9);
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+/* Cards */
+.cards {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.card {
+  flex: 1;
+  padding: 0;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  background: #f8f8f8;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  text-align: center;
+  overflow: hidden; /* para que el header se vea integrado */
+}
+
+.card p {
+  padding: 10px;
+}
+
+.card img {
+  margin-bottom: 10px;
+  width: 60px;
+}
+
+/* Encabezados de las tarjetas */
+.card-header {
+  color: #fff;
+  padding: 8px;
+  font-weight: bold;
+}
+
+/* Colores por tipo */
+.html-bg {
+  background: #d63031; /* rojo */
+}
+
+.css-bg {
+  background: #0984e3; /* azul */
+}
+
+.js-bg {
+  background: #55efc4; /* verde claro */
+  color: #000; /* texto negro para contraste */
+}
+
+/* Texto resaltado */
+.highlight {
+  background: yellow;
+  font-weight: bold;
+}
+
+/* Imagen casas */
+.casas {
+  display: block;
+  margin: 20px auto;
+  max-width: 400px;
+}
+
+/* Resumen */
+.resumen p {
+  font-style: italic;
+  text-align: center;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 10px;
+  color: #555;
+}
+
